@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+server/logs/
+server/uploads/
+
+# Databases & Vector Stores
+server/chroma_db/
+
+# Node.js / Frontend
+client/node_modules/
+client/dist/
+client/.env
+.eslintcache
+
+# OS-specific
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# Other
+*.log
+.vscode/
+.idea/
